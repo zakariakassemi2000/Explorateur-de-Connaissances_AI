@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/columnsview.tsx","./src/components/questioncard.tsx","./src/components/searchbar.tsx","./src/services/gemini.ts"],"version":"5.9.3"}
